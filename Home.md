@@ -1,1 +1,1 @@
-Welcome to the VanilaJS_projects wiki!
+주의해야 하거나 알고 있으면 좋은 사항들 정리
