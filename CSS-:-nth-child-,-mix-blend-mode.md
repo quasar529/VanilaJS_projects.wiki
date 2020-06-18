@@ -1,13 +1,20 @@
 형제 사이에서의 순서에 따라 요소를 선택
 EX)
+>
 `/* 목록의 두 번째 <li> 선택 */`
-`li:nth-child(2) { `
-  `color: lime;`
-`}`
+
+ `li:nth-child(2) { `
+
+   `color: lime;`
+
+ `}`
 
 `/* 임의의 그룹에서 네 번째에 위치하는 모든 요소 선택 */`
+
 `:nth-child(4n) {`
+
   `color: lime;`
+
 `}`
 
 _Text-Portrait_ 에선
